@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-05T18:41:38.889Z",
-  "state": "▼ Ebb",
-  "currentLevel": 0.37,
-  "previousLow": "5 Dec, 11:00",
-  "previousLowTime": "2026-12-05T10:00:00.000Z",
-  "previousLowLevel": -0.753,
+  "updated": "2026-12-06T00:36:02.491Z",
+  "state": "▲ Flood",
+  "currentLevel": -0.5,
+  "previousLow": "5 Dec, 23:30",
+  "previousLowTime": "2026-12-05T22:30:00.000Z",
+  "previousLowLevel": -1.065,
   "previousHigh": "5 Dec, 17:10",
   "previousHighTime": "2026-12-05T16:10:00.000Z",
   "previousHighLevel": 1.161,
   "nextHigh": "6 Dec, 05:45",
   "nextHighTime": "2026-12-06T04:45:00.000Z",
   "nextHighLevel": 1.182,
-  "nextLow": "5 Dec, 23:30",
-  "nextLowTime": "2026-12-05T22:30:00.000Z",
-  "nextLowLevel": -1.065
+  "nextLow": "6 Dec, 11:50",
+  "nextLowTime": "2026-12-06T10:50:00.000Z",
+  "nextLowLevel": -0.861
 }
